@@ -1,0 +1,44 @@
+# Génère des brouillons de posts LinkedIn 3x/semaine (Lun/Mer/Ven ~9h Paris),
+# SANS publier (pas de navigateur en CI). Les brouillons sont uploadés en artifact
+# à relire, puis à publier depuis ta machine avec `npm run li:publish`.
+#
+# Prérequis : ajoute le secret ANTHROPIC_API_KEY dans
+#   Settings > Secrets and variables > Actions.
+# Optionnel : ce workflow est un CONFORT. La vraie publication reste locale.
+
+name: LinkedIn drafts
+
+on:
+  schedule:
+    # GitHub cron = UTC. 07:00 UTC ≈ 9h Paris (été). Lun(1) Mer(3) Ven(5).
+    - cron: "0 7 * * 1,3,5"
+  workflow_dispatch:
+    inputs:
+      sujet:
+        description: "Sujet précis (sinon prend le prochain de topics.json)"
+        required: false
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: npm ci
+      - name: Générer un brouillon
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -n "${{ github.event.inputs.sujet }}" ]; then
+            npx tsx linkedin-agent/src/index.ts run "${{ github.event.inputs.sujet }}"
+          else
+            npx tsx linkedin-agent/src/ci-draft.ts
+          fi
+      - name: Upload du brouillon
+        uses: actions/upload-artifact@v4
+        with:
+          name: linkedin-draft
+          path: linkedin-agent/drafts/*.md
+          if-no-files-found: warn

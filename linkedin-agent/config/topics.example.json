@@ -1,0 +1,11 @@
+{
+  "description": "File d'attente de sujets. Le scheduler prend le premier sujet non utilisé, génère un post, puis le marque comme utilisé. Ajoute autant de sujets que tu veux.",
+  "sujets": [
+    { "sujet": "Pourquoi écouter vaut mieux que pitcher en closing", "utilise": false },
+    { "sujet": "La première vente qui a failli ne jamais arriver", "utilise": false },
+    { "sujet": "Le mythe du closer né vs le process répétable", "utilise": false },
+    { "sujet": "Comment gérer l'objection 'je vais réfléchir'", "utilise": false },
+    { "sujet": "Ce que 3 ans de calls m'ont appris sur la peur de vendre", "utilise": false },
+    { "sujet": "Vendre cher sans se sentir imposteur", "utilise": false }
+  ]
+}

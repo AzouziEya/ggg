@@ -1,0 +1,47 @@
+{
+  "identite": {
+    "prenom": "Ton prénom",
+    "metier": "Ex: fondateur d'une agence de closing / consultant / créateur",
+    "positionnement": "En une phrase, ce pour quoi tu veux être connu sur LinkedIn",
+    "langue": "fr"
+  },
+
+  "histoire_personnelle": [
+    "Raconte ici 3 à 6 moments/anecdotes réels de ton parcours. Sois concret et daté.",
+    "Ex: 'En 2019 j'ai arrêté un CDI confortable pour me lancer dans le closing, sans filet.'",
+    "Ex: 'Mon premier mois à 0€, j'ai failli tout arrêter avant de décrocher mon premier client à 5k€.'",
+    "Ex: 'La leçon qui a tout changé: arrêter de pitcher et commencer à écouter la douleur du prospect.'"
+  ],
+
+  "arguments_cles": [
+    "Tes convictions fortes, tes 'opinions à contre-courant'. Ce sont les angles récurrents de tes posts.",
+    "Ex: 'La plupart des closers échouent parce qu'ils parlent trop.'",
+    "Ex: 'Le talent ne vaut rien sans un process répétable.'",
+    "Ex: 'Vendre cher, c'est d'abord un travail sur soi.'"
+  ],
+
+  "audience_cible": "À qui tu parles: ex. entrepreneurs, coachs, indépendants qui veulent vendre du haut-ticket",
+
+  "style": {
+    "ton": "direct, sans bullshit, chaleureux mais franc",
+    "personne": "je / tu (tutoiement)",
+    "longueur_cible_mots": [120, 220],
+    "emojis": "peu, 0 à 2 max, jamais décoratifs",
+    "hashtags": "0 à 3, pertinents, en fin de post",
+    "hook": "Une première ligne courte et percutante qui coupe le scroll. Jamais de 'Dans ce post je vais vous parler de...'",
+    "structure_preferee": "Hook -> mini-histoire ou constat -> insight/argument -> takeaway concret -> question ou CTA doux",
+    "cta": "Termine souvent par une question ouverte qui invite au commentaire. Pas de 'DM me' agressif.",
+    "a_eviter": [
+      "le jargon corporate ('synergies', 'leverager')",
+      "les formulations de robot / trop lisses",
+      "les listes à rallonge de buzzwords",
+      "sur-promettre ou faire du hype creux",
+      "commencer par 'Aujourd'hui je voulais partager...'"
+    ]
+  },
+
+  "exemples_de_posts": [
+    "Colle ici 1 à 3 de TES anciens posts LinkedIn qui te ressemblent vraiment. Le modèle s'en sert comme référence de voix. C'est l'élément le plus important pour sonner comme toi.",
+    "Exemple à remplacer par un vrai post à toi."
+  ]
+}

@@ -33,3 +33,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# linkedin-agent : données perso, session connectée, brouillons générés
+linkedin-agent/config/profile.json
+linkedin-agent/.session/
+linkedin-agent/drafts/*.md
+linkedin-agent/error-*.png
